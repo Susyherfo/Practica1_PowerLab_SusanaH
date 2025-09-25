@@ -1,0 +1,211 @@
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 1
+Código sucursal: SA
+Provincia: SJ
+Cantón: SP
+Correo: PRUEBA@PRUEBA.COM
+Teléfono: 54654645
+Sucursal añadida.
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 2
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1
+Cédula instructor: 654654
+Nombre: Carlos
+Teléfono: 65465465
+Correo: intprueba@prueba.com
+Fecha nacimiento instructor (YYYY,MM,DD): 1995,08,21
+Especialidades (separadas por coma): spinning, yoga
+Instructor agregado.
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 3
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1 
+Cédula cliente: 27430296
+Nombre: Susana
+Teléfono: 54654654
+Correo: clprueba@prueba.com
+Sexo (M/F): F
+Fecha nacimiento cliente (YYYY,MM,DD): 1995,08,20
+Instructores disponibles:
+1. Carlos
+Seleccione instructor: 1
+Cliente agregado.
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 4
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1
+1. Susana
+Seleccione cliente: 1
+Peso (kg): 74
+Estatura (m): 167
+Medición agregada: Fecha: 2025-09-25 | Peso: 74.0 kg | Estatura: 167.0 m | IMC: 0.0 (Delgadez severa)
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 5
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1
+1. Susana
+Seleccione cliente: 1
+Hace ejercicio? (s/n): n
+IMC: 0.0 (Delgadez severa)
+Proteínas: 59.2 - 59.2 g/día
+Vasos de agua (250ml): 11
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 6
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1
+Nombre ejercicio: yoga
+Área (pecho_triceps/biceps/piernas/espalda): biceps
+Descripción: estiramientos
+Ejercicio agregado.
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 7
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1
+1. Susana
+Seleccione cliente: 1
+Ejercicios disponibles:
+1. yoga (biceps)
+Seleccione ejercicios (ej: 1,2): 1
+Rutina asignada.
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 8
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1
+Código clase: Prueba
+Especialidad: spinning
+Capacidad: 6
+Salón: 2
+1. Carlos
+Seleccione instructor: 1
+Horario: 7am
+Clase creada correctamente.
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 9
+Sucursales disponibles:
+1. SA - SJ, SP
+Seleccione sucursal: 1
+1. Susana
+Seleccione cliente: 1
+1. Prueba - spinning
+Seleccione clase: 1
+Inscripción exitosa.
+
+=== MENÚ PRINCIPAL - POWERLAB ===
+1. Crear sucursal
+2. Registrar instructor en sucursal
+3. Registrar cliente en sucursal
+4. Agregar medición a cliente
+5. Consultar recomendaciones de cliente
+6. Crear ejercicio en sucursal
+7. Asignar rutina a cliente
+8. Crear clase grupal en sucursal
+9. Matricular cliente en clase grupal
+0. Salir
+Seleccione una opción: 0
+¡Gracias por usar PowerLab! 👋
